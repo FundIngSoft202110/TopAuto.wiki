@@ -6,7 +6,7 @@
 **Clases:**
 
 ![imgClases](https://user-images.githubusercontent.com/58142219/112772273-6dfd2c00-8ff5-11eb-8fe7-bf3741401735.png)
-Aclaracion: las descripciones al abrir la imagen si se ven claras aplicando zoom,no se pierde calidad de imagen
+Aclaracion: al imagen si se ven claras aplicando zoom,no se pierde calidad de imagen
 
 **Componentes:**
 
