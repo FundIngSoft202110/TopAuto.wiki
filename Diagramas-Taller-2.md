@@ -12,3 +12,7 @@ Aclaracion: al imagen si se ven claras aplicando zoom,no se pierde calidad de im
 
 ![imgComponentes](https://user-images.githubusercontent.com/58142219/112771712-ced73500-8ff2-11eb-8348-144ce85fc142.png)
 Aclaracion: las descripciones al abrir la imagen si se ven claras aplicando zoom,no se pierde calidad de imagen
+
+**Despliegue:**
+
+![imgDespliegue](https://user-images.githubusercontent.com/58142219/112773190-ac491a00-8ffa-11eb-985f-afcaa26ff336.png)
